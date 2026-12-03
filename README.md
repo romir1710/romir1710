@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=4B0082,8A2BE2,9400D3&height=220&section=header&text=Romir%20Tandon&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20AI%20Specialist&descAlignY=55&descAlign=50" alt="Romir Tandon Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=4B0082,8A2BE2,9400D3&height=220&section=header&text=Romir%20Tandon&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20Applied%20AI&descAlignY=55&descAlign=50" alt="Romir Tandon Banner" width="100%" />
 
   <a href="https://github.com/romir1710">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+@+Greenwich;Google+ADC+Hackathon+Winner;Agentic+AI,+ML,+%26+Full+Stack;Next.js,+Python,+%26+Cloud+Tech" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+@+Greenwich;Google+ADC+Hackathon+Winner;F1+Strategy,+Event+Streaming+%26+Agentic+AI;Seeking+a+2027%2F28+Industrial+Placement" alt="Typing SVG" />
   </a>
 </div>
 
@@ -29,27 +29,27 @@
 
 ## 🔬 About Me
 
-I am a **Software Engineering** student at the University of Greenwich, specializing in Artificial Intelligence, Machine Learning, and full-stack development. Operating with a product engineering mindset, I bridge the gap between complex theoretical AI and production-ready applications. My technical expertise spans Python, Next.js, and modern cloud technologies. I possess strong experience in Agentic AI, having architected autonomous agents that interface seamlessly with Web3 and blockchain tools.
+I'm a **Software Engineering** student at the University of Greenwich, where I have an **85.6% weighted average** and serve as President of the Quiz Society. I build backend systems and applied AI tools. At **AGL-Hakuhodo Data Labs**, I built a Python and SQL validation engine that cut a retail data check from an hour to 20 minutes. At **Elevana**, I built FastAPI services for LLM applications and reduced inference latency by 65%.
 
-Beyond core software development, I have continuously validated my knowledge through industry certifications in Cybersecurity, Software Development, IoT, and Agentic AI Development. I am actively seeking software engineering internships to contribute to high-impact projects and scale enterprise-grade applications.
+Outside my internships, I've used race timing data to reconstruct an F1 leaderboard, built a Kafka pipeline that scores transactions as they arrive, and developed a panel of AI advisers that can disagree about the same decision. I also led the four-person team behind **OmniSearch AI**, which won first place at the Google ADC Hackathon.
 
-**Currently Open To:** Software engineering internships, open-source collaborations, and AI research initiatives.
+**Currently Open To:** 2027/28 UK industrial placements in software engineering, backend development and applied AI, plus open-source collaborations.
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 
 ### Frontend
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
 
 ### Backend & Databases
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase&logoColor=white)
 
 ### Cloud, DevOps & Tooling
-![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=flat&logo=langchain&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-%231C3C3C.svg?style=flat&logo=langchain&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=flat&logo=linux&logoColor=black) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=flat&logo=n8n&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-%231C3C3C.svg?style=flat&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=flat&logo=langgraph&logoColor=white) ![LangSmith](https://img.shields.io/badge/LangSmith-%231C3C3C.svg?style=flat&logo=langchain&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=flat&logo=linux&logoColor=black) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=flat&logo=n8n&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 
 ---
 
@@ -57,10 +57,10 @@ Beyond core software development, I have continuously validated my knowledge thr
 
 | Domain | Proficiency | Details |
 | :--- | :---: | :--- |
-| **Agentic AI Architecture** | Advanced | LangChain, Gemini, ReAct frameworks, Agentic design |
-| **LLM Orchestration & Search** | Advanced | LangSmith tracing, Semantic Search, RAG implementation |
-| **Web3 & Blockchain AI** | Intermediate | VeChain, Smart contracts, Autonomous agents |
-| **Full Stack AI Delivery** | Advanced | Next.js, React, Tailwind CSS integration |
+| **Agentic AI Architecture** | Project experience | Built a LangGraph agent that reruns an F1 strategy simulation when a user changes a pit lap or tyre compound. |
+| **LLM Orchestration** | Project experience | Ran three independent adviser calls in parallel, then passed their assessments to a Chairperson for a final recommendation. |
+| **LLM Backend Engineering** | Internship experience | Built FastAPI services at Elevana and reduced inference latency by 65% through token and context optimisation. |
+| **AI-Assisted Data Validation** | Internship experience | Used Gemini to explain retail data discrepancies detected by 21 Python and SQL checks. Each reported figure came from the validation engine. |
 
 ---
 
@@ -69,88 +69,100 @@ Beyond core software development, I have continuously validated my knowledge thr
 <details>
   <summary><b>👔 Personal Board of Directors</b></summary>
   <br>
-  A premium dark-themed web app featuring LangGraph orchestration and a parallelised multi-agent AI board to analyze user ideas.
+  Submit a decision or upload a PDF to get three independent assessments and a recommendation from an AI Chairperson.
   
   | Metric | Details |
   | :--- | :--- |
-  | **Stack** | FastAPI, LangGraph, Supabase, Vanilla JS, HTML/CSS, pypdf |
-  | **Scale** | 4 distinct AI personas operating in a single-page application |
-  | **Performance** | Parallelized 3 advisor nodes for ~50% faster response times |
-  | **Security** | Supabase authentication and secure Bring-Your-Own-Key (BYOK) support |
-  | **Impact** | Real-time synthesis of ideas with PDF context extraction |
-  | **Repository** | [View Source Code](https://github.com/romir1710/personal-board-of-directors-web) |
+  | **Stack** | Python, FastAPI, LangGraph, Supabase, JavaScript, HTML/CSS, pypdf |
+  | **Scale** | Three advisers and one Chairperson review each submission. |
+  | **Performance** | A Python thread pool runs the three independent adviser calls concurrently. |
+  | **Access** | Google, GitHub and email sign-in through Supabase, with optional bring-your-own-key support. |
+  | **Output** | Users can compare the advisers' reasoning, read the Chairperson's next steps and ask follow-up questions. |
+  | **Repository** | [View Source Code](https://github.com/romir1710/personal-board-of-directors-web) · [Live Demo](https://personal-board-of-directors-web.vercel.app/) |
   
-  *Professional Context:* Engineered a high-performance backend using FastAPI and LangGraph to coordinate multiple AI agents simultaneously via ThreadPoolExecutor. Implemented flexible multi-provider LLM integration (Gemini, OpenAI, Claude, OpenRouter) and robust session management with Supabase.
+  *Professional Context:* I gave each adviser a different job. The Visionary looks for opportunities, the Pragmatist assesses feasibility, and the Devil's Advocate challenges assumptions. Each forms an opinion independently before the Chairperson sees all three. FastAPI extracts text from uploaded PDFs and carries earlier discussion into follow-up turns.
 </details>
 
 <details>
   <summary><b>🛡️ FlowState: Fintech Fraud Detection Pipeline</b></summary>
   <br>
-  A production-deployed, full-stack real-time fraud detection system built on an event-driven Kafka architecture.
+  An event-driven pipeline that generates synthetic transactions, scores them as they arrive and streams the results to a React dashboard.
   
   | Metric | Details |
   | :--- | :--- |
-  | **Stack** | Apache Kafka, Node.js, Redis, PostgreSQL, React, Vite, WebSockets |
-  | **Scale** | Continuous live transaction streaming and processing pipeline |
-  | **Performance** | Low-latency 60-second fixed-window velocity caching via Redis |
-  | **Security** | Custom two-factor risk-scoring algorithm (amount + velocity) |
-  | **Impact** | Instantaneous live browser dashboard updates via WebSockets |
-  | **Repository** | [View Source Code](https://github.com/romir1710/FlowState_Fintech_Fraud_Detection) |
+  | **Stack** | TypeScript, Node.js, Apache Kafka, Redis, PostgreSQL, React, Vite, WebSockets |
+  | **Ordering** | The producer partitions Kafka messages by user ID to preserve each user's transaction order. |
+  | **Scoring** | Transaction amount and frequency in a 60-second Redis window produce a risk score from 0 to 100. |
+  | **Storage** | The consumer flags scores above 75 and stores the corresponding transactions in PostgreSQL. |
+  | **Delivery** | WebSockets push scores to the dashboard, and the client reconnects after a dropped connection. |
+  | **Repository** | [View Source Code](https://github.com/romir1710/FlowState_Fintech_Fraud_Detection) · [Live Demo](https://flow-state-fintech-fraud-detection.vercel.app/) |
   
-  *Professional Context:* Engineered a real-time data pipeline streaming events from a Node.js producer through Apache Kafka to a fraud-scoring consumer. Designed a custom risk algorithm weighting transaction amounts against Redis-backed velocity counters, persisting flagged events in PostgreSQL, and broadcasting them live to a React dashboard.
+  *Professional Context:* Two details mattered here. The Redis counter expires 60 seconds after a user's first transaction, so later events cannot keep extending the window. A unique transaction ID in PostgreSQL prevents duplicate flagged rows if Kafka redelivers a message.
 </details>
 
 <details>
   <summary><b>🏆 OmniSearch AI - Accessible Search Engine</b></summary>
   <br>
-  A WCAG 2.2 AA-compliant search engine designed for total accessibility.
+  An accessible search engine our four-person team built in three hours at the Google ADC Hackathon.
   
   | Metric | Details |
   | :--- | :--- |
-  | **Stack** | Next.js 16, React 19, Tailwind CSS, Vercel, Google Antigravity |
-  | **Scale** | Fully compliant WCAG 2.2 AA application |
-  | **Performance** | Responsive Framer Motion animations |
-  | **Security** | Secure and accessible UI architecture |
-  | **Impact** | 1st place winner at the Google ADC Hackathon |
-  | **Repository** | [Live at omnisearch-ai.vercel.app](https://omnisearch-ai.vercel.app) |
+  | **Stack** | Next.js, React, Tailwind CSS, Vercel, Google Antigravity |
+  | **Reading View** | AI Access View presents a plain-language version of a web page inside the search interface. |
+  | **Navigation** | Full keyboard navigation and screen-reader support. |
+  | **Display** | Light, dark and high-contrast themes, with dyslexia-friendly font options. |
+  | **Impact** | First place among 10+ teams, followed by a presentation at Google's King's Cross office. |
+  | **Repository** | [View Source Code](https://github.com/romir1710/omnisearch-ai) · [Live Demo](https://omnisearch-ai.vercel.app/) |
   
-  *Professional Context:* Engineered an AI Access View featuring 4 cognitive modes (Vision, Motor, Cognitive, ADHD), complete with full keyboard navigation and >=4.5:1 contrast ratios. Implemented user-centric design principles including light/dark/high-contrast themes and dyslexia-friendly fonts.
+  *Professional Context:* I led the team and worked on what happens after someone chooses a search result. AI Access View lets the reader open the content in plain language and keep the accessibility settings they were already using in the search interface.
 </details>
 
 <details>
-  <summary><b>🏎️ F1 Race Strategy AI Agent</b></summary>
+  <summary><b>🏎️ F1 Live Race Strategy Copilot</b></summary>
   <br>
-  A real-time autonomous agent utilizing the ReAct framework to analyze dynamic race variables and deliver F1 strategy decisions.
+  A lap-by-lap replay of the 2024 Bahrain Grand Prix where users can change a pit strategy and see the model's projected time difference.
   
   | Metric | Details |
   | :--- | :--- |
-  | **Stack** | Python, LangChain, Google Gemini 2.5 Flash, Telegram Bot API |
-  | **Scale** | Concurrent multi-user session handling |
-  | **Performance** | Async Python architecture processing real-time analytics |
-  | **Security** | Per-user rate limiting (10 calls/day) |
-  | **Impact** | Full agent observability tracked via LangSmith |
+  | **Stack** | Python, FastAPI, LangGraph, Gemini, Next.js, PostgreSQL, OpenF1 |
+  | **Scale** | Replays the race from 1,129 OpenF1 records across a 20-driver field. |
+  | **Race Data** | Recorded positions covered about 22% of driver-lap combinations. Timing gaps and known positions help reconstruct the running order. |
+  | **Strategy Model** | A tyre degradation model compares staying out, pitting immediately and delaying a stop. |
+  | **Agent Workflow** | A what-if question can change the pit lap or tyre compound and trigger a fresh simulation. |
   | **Repository** | [View Source Code](https://github.com/romir1710/F1-Live-Race-Strategy-Copilot) |
-
-  *Professional Context:* Integrated 4 custom tools covering tyre degradation, pit window calculations, telemetry, and web search to provide highly accurate strategy calls. Designed a seamless human-in-the-loop pit confirmation flow.
+  
+  *Professional Context:* I separated the strategy calculation from the language model. The Python engine computes the projections, and the LangGraph agent uses those results to explain the trade-off. The replay precomputes strategies for selected drivers and supports on-demand queries for others in the field.
 </details>
 
 ---
 
 ## 💼 Experience
 
-**Google ADC Hackathon Winner Team Leader** | Google for Developers
+**Technology Intern** | AGL-Hakuhodo Data Labs
+*08/2026 - 10/2026* | Gurugram (Delhi NCR), India
+* Built a Python and SQL validation engine that ran 21 checks on 50,000+ SKU-location records, cutting manual validation time from one hour to 20 minutes per run.
+* Made pricing, on-shelf availability and completeness checks configurable across 8+ consumer goods clients and 5+ retail platforms, including Blinkit, Instamart and Zepto.
+* Integrated Gemini into the data science dashboard to explain failed checks to stakeholders. The validation engine supplied the figures, so each discrepancy could be traced back to a rule.
+`Python` `SQL` `Data Validation` `Gemini`
+
+**AI Software Engineering Intern and Summer Cohort Builder** | Elevana
+*05/2026 - 07/2026* | London, UK (Remote)
+* Built Python REST APIs with FastAPI for LLM applications. Reduced inference latency by 65% by optimising token usage and the context sent with each request.
+* Helped take two AI prototypes into production and refined their architecture through mentor reviews.
+* Selected for a global student founder cohort from more than 1,000 applicants.
+`Python` `FastAPI` `REST APIs` `LLM Optimisation`
+
+**Google ADC Hackathon - 1st Place, Team Lead** | Google for Developers
 *04/2026 - 04/2026* | London, UK
-* Led a 4-person team to secure 1st place at the Google ADC Hackathon.
-* Directed the development of OmniSearch AI, a WCAG 2.2 AA-compliant search engine utilizing Next.js, Tailwind CSS, and Vercel.
-* Architected a specialized AI Access View incorporating 4 distinct cognitive modes (Vision, Motor, Cognitive, ADHD) alongside full keyboard navigation.
-* Presented the platform live to specialized accessibility experts at Google's ADC Centre in London.
+* Led a four-person team to first place among 10+ teams with OmniSearch AI, an accessible search engine built in three hours.
+* Built a plain-language reading view, keyboard navigation and screen-reader support using Next.js and Tailwind CSS.
+* Presented the working product to accessibility experts at Google's King's Cross office.
 `Next.js` `Tailwind CSS` `Product Engineering` `Accessibility`
 
 **Blockchain AI Agent Developer** | VeChain Hackathon
 *02/2026 - 02/2026* | London, UK
-* Engineered highly capable AI agents designed to interface directly with the VeChain blockchain, utilizing proprietary developer tools.
-* Acquired practical, hands-on experience in Agentic AI, significantly strengthening expertise in autonomous agent design and Web3 ecosystems.
-* Benefited from direct industry mentorship provided by the VeChain team, securing valuable insights into the deployment of real-world agent applications.
+* Built AI agents that interacted with the VeChain blockchain using its developer tools.
+* Worked with VeChain mentors on connecting agent decisions to blockchain operations.
 `Python` `Web3` `Blockchain` `Agentic AI`
 
 ---
@@ -159,9 +171,9 @@ Beyond core software development, I have continuously validated my knowledge thr
 
 | Recognition | Details |
 | :---: | :--- |
-| **🥇 1st Place Winner** | Google ADC Hackathon (Team Leader - OmniSearch AI) |
-| **🔗 Blockchain Developer** | Built autonomous agents under mentorship at VeChain Hackathon |
-| **👔 Agentic AI Engineer** | Architected an AI Personal Board of Directors, with built in BYOK and Google, GitHub & Email Sign Up |
+| **🥇 Google ADC Hackathon Winner** | Led the team behind OmniSearch AI to first place and presented the product at Google's King's Cross office. |
+| **🎓 Academic Performance** | 85.6% weighted average in BEng (Hons.) Software Engineering with Placement Year at the University of Greenwich. Expected graduation June 2029. |
+| **👔 Student Leadership** | President of the University of Greenwich Quiz Society. |
 
 ---
 
@@ -175,7 +187,9 @@ Beyond core software development, I have continuously validated my knowledge thr
 <img src="https://img.shields.io/badge/Anthropic-Claude_101_%26_AI_Fluency-0D1117?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
 <img src="https://img.shields.io/badge/LangChain_Academy-Intro_to_LangChain_Python-0D1117?style=for-the-badge&logo=python&logoColor=white" alt="LangChain" />
 
-**Security & Infrastructure**<br>
+**Software Engineering, Security & Infrastructure**<br>
+<img src="https://img.shields.io/badge/JPMorgan_Chase_%26_Co.-Software_Engineering_Job_Simulation-0D1117?style=for-the-badge&logoColor=white" alt="JPMorgan Chase & Co. Software Engineering Job Simulation" />
+<img src="https://img.shields.io/badge/Bright_Network_IEUK_2026-Technology_and_Engineering_Virtual_Internship-0D1117?style=for-the-badge&logoColor=white" alt="Bright Network IEUK 2026 Technology and Engineering Virtual Internship" />
 <img src="https://img.shields.io/badge/The_Linux_Foundation-Secure_AI%2FML_Software_Dev-0D1117?style=for-the-badge&logo=linux&logoColor=white" alt="Linux Foundation" />
 <img src="https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-0D1117?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
 
@@ -214,20 +228,21 @@ status:
 
   learning:
 
-    - Agentic AI Architectures
-    - Cybersecurity & IoT Infrastructure
+    - Event-driven backend design with Kafka, Redis and PostgreSQL
+    - Agent evaluation and retrieval-augmented generation
 
   building:
 
-    - Personal Board of Directors (Multi-agent Telegram Bot + Website, LangGraph & Gemini 2.5 Flash)
-    - F1 Race Strategy AI Agent (LangChain & Gemini 2.5 Flash)
+    - F1 Live Race Strategy Copilot for race replays and pit-strategy comparisons
+    - FlowState for transaction streaming and real-time risk scoring
 
   exploring:
 
-    - Advanced ReAct AI Implementations
-    - Enterprise Cloud Orchestration
+    - Motorsport simulation and race-data analysis
+    - Tool-using AI agents that can explain their results
 
   open to:
 
-    - Software Engineering & AI Engineering Internships
-    - Open Source AI Contributions
+    - 2027/28 UK software engineering and applied AI industrial placements
+    - Open-source AI and backend engineering collaborations
+```
